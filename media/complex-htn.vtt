@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Follow a fixed task decomposition. Commit to the initial sequence before execution.
+
+00:00:01.708 --> 00:00:03.583
+Drive to dining table. Follow the fixed destination binding.
+
+00:00:03.583 --> 00:00:04.000
+Locate the used bowl. Confirm the target at the planned source.
+
+00:00:04.000 --> 00:00:05.292
+Grasp the used bowl. Pick up the object for the planned delivery.
+
+00:00:05.292 --> 00:00:09.875
+Drive to sink drainboard. Follow the fixed destination binding.
+
+00:00:09.875 --> 00:00:11.292
+Place the used bowl. Complete the placement at the planned destination.
+
+00:00:11.292 --> 00:00:12.875
+Drive to kitchen cupboard. Follow the fixed destination binding.
+
+00:00:12.875 --> 00:00:15.375
+Open kitchen cupboard. Expose the contents of the selected location.
+
+00:00:15.375 --> 00:00:16.958
+Grasp the clean plate. Pick up the object for the planned delivery.
+
+00:00:16.958 --> 00:00:20.375
+Drive to dining table. Follow the fixed destination binding.
+
+00:00:20.375 --> 00:00:21.792
+Place the clean plate. Complete the placement at the planned destination.
+
+00:00:21.792 --> 00:00:26.833
+Drive to fridge. Follow the fixed destination binding.
+
+00:00:26.833 --> 00:00:29.333
+Open fridge. Expose the contents of the selected location.
+
+00:00:29.333 --> 00:00:30.917
+Grasp the juice carton. Pick up the object for the planned delivery.
+
+00:00:30.917 --> 00:00:35.958
+Drive to dining table. Follow the fixed destination binding.
+
+00:00:35.958 --> 00:00:37.375
+Place the juice carton. Complete the placement at the planned destination.
+
+00:00:37.375 --> 00:00:38.625
+Drive to dining sideboard. Follow the fixed destination binding.
+
+00:00:38.625 --> 00:00:41.125
+Open dining sideboard. Expose the contents of the selected location.
+
+00:00:41.125 --> 00:00:42.708
+Grasp the cloth napkin. Pick up the object for the planned delivery.
+
+00:00:42.708 --> 00:00:43.958
+Drive to dining table. Follow the fixed destination binding.
+
+00:00:43.958 --> 00:00:45.375
+Place the cloth napkin. Complete the placement at the planned destination.
+
+00:00:45.375 --> 00:00:48.083
+Goal verified. The final scene satisfies every placement goal.

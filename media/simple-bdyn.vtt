@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Delivery order
+Acquire the cup, then carry it to the kitchen.
+
+00:00:01.708 --> 00:00:03.417
+Drive to coffee table
+Follow the hall and approach the work surface.
+
+00:00:03.417 --> 00:00:03.833
+Localize cup
+Confirm the target is within reach.
+
+00:00:03.833 --> 00:00:05.125
+Grasp cup
+Close the gripper and lift the object.
+
+00:00:05.125 --> 00:00:09.917
+Drive to sink drainboard
+Follow the hall and approach the work surface.
+
+00:00:09.917 --> 00:00:11.333
+Place cup on sink drainboard
+Release the object at the delivery pose.
+
+00:00:11.333 --> 00:00:14.042
+Goal verified
+Cup on the kitchen drainboard.

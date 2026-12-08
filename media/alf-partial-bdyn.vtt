@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Decompose the task. Use the ALFWorld-style acquire, transform, and deliver phases.
+
+00:00:01.708 --> 00:00:03.417
+Rank the hidden location. The first drawer has the higher initial plausibility.
+
+00:00:03.417 --> 00:00:05.875
+Drive to pantry drawer 1. Follow the planned route.
+
+00:00:05.875 --> 00:00:08.375
+Open pantry drawer 1. Inspect the open drawer for the keychain.
+
+00:00:08.375 --> 00:00:10.083
+Drawer 1 contains no keychain. The initial source assumption is refuted.
+
+00:00:10.083 --> 00:00:12.792
+Tier 1 · update source belief. Inspect drawer 2 after the first location is ruled down.
+
+00:00:12.792 --> 00:00:13.958
+Drive to pantry drawer 2. Follow the planned route.
+
+00:00:13.958 --> 00:00:16.458
+Open pantry drawer 2. Expose the alternative location.
+
+00:00:16.458 --> 00:00:18.167
+Keychain found in drawer 2. The new source is confirmed by observation.
+
+00:00:18.167 --> 00:00:19.750
+Pick up the keychain. The gripper retains the object during transport.
+
+00:00:19.750 --> 00:00:23.667
+Drive to dining table. Follow the planned route.
+
+00:00:23.667 --> 00:00:25.083
+Place the keychain. Release on the dining table.
+
+00:00:25.083 --> 00:00:27.792
+Goal verified. The keychain is on the dining table.

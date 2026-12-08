@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Decompose the task. Use the ALFWorld-style acquire, transform, and deliver phases.
+
+00:00:01.708 --> 00:00:04.708
+Drive to prep counter. Follow the planned route.
+
+00:00:04.708 --> 00:00:06.000
+Pick up the red apple. The gripper retains the object during transport.
+
+00:00:06.000 --> 00:00:07.250
+Drive to microwave 1. Follow the planned route.
+
+00:00:07.250 --> 00:00:08.917
+Microwave 1 is offline. The apple stays in the gripper while the offline appliance is evaluated.
+
+00:00:08.917 --> 00:00:09.833
+Tier 2 · replace the failed heat phase. Use microwave 2 and retain the apple.
+
+00:00:09.833 --> 00:00:11.000
+Drive to microwave 2. Follow the planned route.
+
+00:00:11.000 --> 00:00:13.083
+Heat the red apple. The symbolic heat predicate is now satisfied.
+
+00:00:13.083 --> 00:00:15.833
+Drive to dining table. Follow the planned route.
+
+00:00:15.833 --> 00:00:17.250
+Place the red apple. Release on the dining table.
+
+00:00:17.250 --> 00:00:19.958
+Goal verified. The heated apple is on the dining table.

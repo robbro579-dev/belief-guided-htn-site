@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Follow a fixed task decomposition. Commit to the initial sequence before execution.
+
+00:00:01.708 --> 00:00:04.750
+Drive to entry console drawer. Follow the fixed destination binding.
+
+00:00:04.750 --> 00:00:07.250
+Open entry console drawer. Expose the contents of the selected location.
+
+00:00:07.250 --> 00:00:08.958
+Inspect the entry drawer. The open drawer contains no keys.
+
+00:00:08.958 --> 00:00:10.667
+Goal unmet · fixed source refuted. The keys are absent from the selected drawer, so execution stops.

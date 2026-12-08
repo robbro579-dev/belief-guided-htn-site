@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Decompose the task. Use the ALFWorld-style acquire, transform, and deliver phases.
+
+00:00:01.708 --> 00:00:03.417
+Schedule clearing before washing. The visible bowl occupies the wash station.
+
+00:00:03.417 --> 00:00:07.083
+Drive to wash station. Follow the planned route.
+
+00:00:07.083 --> 00:00:08.375
+Pick up the turquoise bowl. The gripper retains the object during transport.
+
+00:00:08.375 --> 00:00:11.208
+Drive to staging counter. Follow the planned route.
+
+00:00:11.208 --> 00:00:12.625
+Place the turquoise bowl. Release on the staging counter.
+
+00:00:12.625 --> 00:00:15.708
+Drive to prep counter. Follow the planned route.
+
+00:00:15.708 --> 00:00:17.000
+Pick up the white plate. The gripper retains the object during transport.
+
+00:00:17.000 --> 00:00:18.250
+Drive to wash station. Follow the planned route.
+
+00:00:18.250 --> 00:00:20.333
+Clean the white plate. The symbolic clean predicate is now satisfied.
+
+00:00:20.333 --> 00:00:24.750
+Drive to dining table. Follow the planned route.
+
+00:00:24.750 --> 00:00:26.167
+Place the white plate. Release on the dining table.
+
+00:00:26.167 --> 00:00:28.875
+Goal verified. The plate is clean and on the dining table.

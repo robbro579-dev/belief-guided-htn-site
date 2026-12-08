@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Anonymous supplementary material for a study of belief-guided dynamic HTN planning.">
+  <meta name="theme-color" content="#f5f6f1">
+  <title>Belief-Guided Dynamic HTN Planning | Anonymous Supplement</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="architecture.css">
+  <script src="architecture.js" defer></script>
+  <script src="results.js" defer></script>
+  <script src="alfworld.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main">
+    <section class="hero container" id="top" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">Anonymous paper supplement</p>
+        <h1 id="title">Belief-guided dynamic HTN planning</h1>
+        <p class="hero-subtitle">Evidential plan repair under partial observability</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#demos">VirtualHome</a>
+          <a class="button button-text" href="#alfworld">ALFWorld</a>
+          <a class="button button-text" href="#results">Results</a>
+        </div>
+      </div>
+      <section class="architecture" id="architecture" aria-labelledby="architecture-title" data-path="success">
+        <div class="architecture-header">
+          <h2 id="architecture-title">Planner architecture</h2>
+          <div class="flow-controls" role="group" aria-label="Flow playback">
+            <button type="button" class="flow-play" data-play>Play flow</button>
+            <button type="button" class="flow-next" data-next>Next step</button>
+          </div>
+        </div>
+        <div class="flow-choices" role="group" aria-label="Execution outcome to trace">
+          <button type="button" data-flow="success" aria-pressed="true">Success</button>
+          <button type="button" data-flow="missing" aria-pressed="false">Missing object</button>
+          <button type="button" data-flow="blocked" aria-pressed="false">Blocked action</button>
+        </div>
+        <div class="flow-graph" aria-label="Planning, execution, and feedback">
+          <div class="flow-grid flow-main">
+            <button class="flow-node" type="button" data-node="decompose" aria-pressed="true">
+              <span>Task + state</span><strong>HTN methods</strong>
+            </button>
+            <button class="flow-node" type="button" data-node="schedule" aria-pressed="false">
+              <span>Plan search</span><strong>Dynamic A*</strong>
+            </button>
+            <button class="flow-node" type="button" data-node="execute" aria-pressed="false">
+              <span>Primitive action</span><strong>Execute</strong>
+            </button>
+          </div>
+          <div class="flow-return" aria-hidden="true"></div>
+          <button class="flow-node flow-outcome" type="button" data-node="outcome" aria-pressed="false">
+            <span>Belief-ShopFixer</span><strong>Execution outcome</strong>
+          </button>
+          <div class="flow-grid flow-branches">
+            <button class="flow-node flow-branch" type="button" data-node="advance" data-branch="success" aria-pressed="false">
+              <span>Success</span><strong>Advance plan</strong>
+            </button>
+            <button class="flow-node flow-branch" type="button" data-node="tier1" data-branch="missing" aria-pressed="false">
+              <span>Target absent</span><strong>Tier 1 · Rebind</strong>
+            </button>
+            <button class="flow-node flow-branch" type="button" data-node="tier2" data-branch="blocked" aria-pressed="false">
+              <span>Precondition fails</span><strong>Tier 2 · Repair</strong>
+            </button>
+          </div>
+          <div class="flow-grid flow-feedback" aria-label="Feedback routes">
+            <span class="flow-feedback-link" data-branch="success">Back to Execute</span>
+            <button class="flow-node flow-belief" type="button" data-node="belief" data-branch="missing" aria-pressed="false">
+              <strong>DST tracker</strong><span>Feeds Dynamic A*</span>
+            </button>
+            <span class="flow-feedback-link" data-branch="blocked">Back to Dynamic A*</span>
+          </div>
+        </div>
+        <div class="flow-inspector" aria-live="polite" aria-atomic="true">
+          <h3 data-step-title>HTN decomposition</h3>
+          <p data-step-detail>Expand the task goal into subtasks using the domain’s HTN methods.</p>
+        </div>
+      </section>
+    </section>
+
+    <section id="demos" class="demos section" aria-labelledby="demos-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="demos-title">VirtualHome comparisons</h2>
+        </div>
+        <div id="scenario-tabs" class="scenario-tabs" role="tablist" aria-label="Task category"></div>
+        <div id="scenario-panels"></div>
+        <noscript><p>Enable JavaScript to choose videos and view the results tables.</p></noscript>
+      </div>
+    </section>
+
+    <section id="alfworld" class="demos section" aria-labelledby="alfworld-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="alfworld-title">ALFWorld-style comparisons</h2>
+          <p>Four custom episodes based on ALFWorld tasks, replayed in MuJoCo with the same mobile manipulator. The complex case uses a scene-specific scheduling rule. The recovery cases use the planner’s belief update and repair code.</p>
+        </div>
+        <div id="alfworld-tabs" class="scenario-tabs" role="tablist" aria-label="ALFWorld task category"></div>
+        <div id="alfworld-panels"></div>
+      </div>
+    </section>
+
+    <section class="section results container" id="results" aria-labelledby="results-title">
+      <div class="section-heading">
+        <h2 id="results-title">Results</h2>
+      </div>
+
+      <div class="summary" aria-labelledby="outcomes-title">
+        <div class="summary-copy">
+          <h3 id="outcomes-title">VirtualHome outcomes</h3>
+          <div class="scores">
+            <div><strong>2/4</strong><span>Fixed-plan HTN</span></div>
+            <div><strong>4/4</strong><span>BDyn-HTN</span></div>
+          </div>
+        </div>
+        <div id="demo-table" class="demo-table"></div>
+      </div>
+
+      <div class="summary alf-summary" aria-labelledby="alf-outcomes-title">
+        <div class="summary-copy">
+          <h3 id="alf-outcomes-title">ALFWorld-style outcomes</h3>
+          <div id="alf-scores" class="scores"></div>
+        </div>
+        <div id="alf-table" class="demo-table"></div>
+      </div>
+
+      <div class="benchmark-heading">
+        <h3>Paper-reported benchmarks</h3>
+      </div>
+      <div id="benchmark-tables" class="benchmark-tables"></div>
+    </section>
+
+  </main>
+
+  <footer class="container site-footer">
+    <p>Anonymous supplementary material for double-blind review</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

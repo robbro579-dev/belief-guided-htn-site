@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Decompose the task. Use the ALFWorld-style acquire, transform, and deliver phases.
+
+00:00:01.708 --> 00:00:03.417
+Drive to dining table. Follow the planned route.
+
+00:00:03.417 --> 00:00:04.708
+Pick up the red mug. The gripper retains the object during transport.
+
+00:00:04.708 --> 00:00:06.917
+Drive to staging counter. Follow the planned route.
+
+00:00:06.917 --> 00:00:08.333
+Place the red mug. Release on the staging counter.
+
+00:00:08.333 --> 00:00:11.042
+Goal verified. The red mug is on the staging counter.

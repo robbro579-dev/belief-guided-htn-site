@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Decompose the task. Use the ALFWorld-style acquire, transform, and deliver phases.
+
+00:00:01.708 --> 00:00:04.708
+Drive to prep counter. Follow the planned route.
+
+00:00:04.708 --> 00:00:06.000
+Pick up the white plate. The gripper retains the object during transport.
+
+00:00:06.000 --> 00:00:07.250
+Drive to wash station. Follow the planned route.
+
+00:00:07.250 --> 00:00:08.917
+Cleaning blocked. The bowl is occupying the washing station.
+
+00:00:08.917 --> 00:00:10.625
+Goal unmet · the wash station is occupied. The committed plan stops before delivery.

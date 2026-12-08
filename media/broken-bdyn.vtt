@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Delivery order
+The washer is open when the task is planned.
+
+00:00:01.708 --> 00:00:05.750
+Drive to laundry bench
+Follow the hall and approach the work surface.
+
+00:00:05.750 --> 00:00:06.167
+Localize striped towel
+Confirm the target is within reach.
+
+00:00:06.167 --> 00:00:07.458
+Grasp striped towel
+Close the gripper and lift the object.
+
+00:00:07.458 --> 00:00:08.542
+Drive to washing machine
+Follow the hall and approach the work surface.
+
+00:00:08.542 --> 00:00:10.042
+Washer door jams shut
+The door closes while the robot is carrying the towel.
+
+00:00:10.042 --> 00:00:11.542
+Washer placement rejected
+The washer door is closed. The robot still holds the towel.
+
+00:00:11.542 --> 00:00:12.458
+Tier 2 · Replan placement
+New destination: the laundry hamper. Keep the same towel in the gripper.
+
+00:00:12.458 --> 00:00:16.750
+Execute replan · drive to the hamper
+Back away from the washer and carry the same towel to the hamper.
+
+00:00:16.750 --> 00:00:20.250
+Place striped towel in open laundry hamper
+Release the object at the delivery pose.
+
+00:00:20.250 --> 00:00:23.667
+Recovery executed · goal verified
+The same towel is inside the hamper.

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Follow a fixed task decomposition. Commit to the initial sequence before execution.
+
+00:00:01.708 --> 00:00:05.750
+Drive to laundry bench. Follow the fixed destination binding.
+
+00:00:05.750 --> 00:00:06.167
+Locate the striped towel. Confirm the target at the planned source.
+
+00:00:06.167 --> 00:00:07.458
+Grasp the striped towel. Pick up the object for the planned delivery.
+
+00:00:07.458 --> 00:00:08.542
+Drive to washing machine. Follow the fixed destination binding.
+
+00:00:08.542 --> 00:00:10.042
+Washer door jams shut. The robot still holds the towel.
+
+00:00:10.042 --> 00:00:11.542
+Washer rejects placement. The door has jammed, leaving the placement precondition unsatisfied.
+
+00:00:11.542 --> 00:00:13.250
+Goal unmet · washer placement blocked. The washer door is closed. The towel remains in the gripper.

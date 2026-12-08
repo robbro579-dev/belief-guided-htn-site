@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Location prior
+The robot starts without the keys’ location.
+
+00:00:01.708 --> 00:00:04.750
+Drive to entry console drawer
+Follow the hall and approach the work surface.
+
+00:00:04.750 --> 00:00:07.250
+Open entry console drawer
+Use the gripper to operate the handle.
+
+00:00:07.250 --> 00:00:08.958
+Inspect entry console drawer
+No keys. Visible: notepad, mail envelopes.
+
+00:00:08.958 --> 00:00:11.667
+Tier 1 · Update belief
+Demote the wrong location and keep the same search method.
+
+00:00:11.667 --> 00:00:14.167
+Close entry console drawer
+Use the gripper to operate the handle.
+
+00:00:14.167 --> 00:00:17.167
+Drive to media cabinet
+Follow the hall and approach the work surface.
+
+00:00:17.167 --> 00:00:19.667
+Open media cabinet
+Use the gripper to operate the handle.
+
+00:00:19.667 --> 00:00:21.375
+Inspect media cabinet
+Keys visible.
+
+00:00:21.375 --> 00:00:22.958
+Grasp keys
+Close the gripper and lift the object.
+
+00:00:22.958 --> 00:00:26.208
+Drive to entry key tray
+Follow the hall and approach the work surface.
+
+00:00:26.208 --> 00:00:27.625
+Place keys on entry key tray
+Release the object at the delivery pose.
+
+00:00:27.625 --> 00:00:30.333
+Goal verified
+Keys on the entry tray.

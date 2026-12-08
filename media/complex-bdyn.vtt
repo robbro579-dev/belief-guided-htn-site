@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Delivery order
+The used bowl must be cleared before any setting is placed.
+
+00:00:01.708 --> 00:00:03.583
+Drive to dining table
+Follow the hall and approach the work surface.
+
+00:00:03.583 --> 00:00:04.000
+Localize used bowl
+Confirm the target is within reach.
+
+00:00:04.000 --> 00:00:05.292
+Grasp used bowl
+Close the gripper and lift the object.
+
+00:00:05.292 --> 00:00:09.875
+Drive to sink drainboard
+Follow the hall and approach the work surface.
+
+00:00:09.875 --> 00:00:11.292
+Place used bowl on sink drainboard
+Release the object at the delivery pose.
+
+00:00:11.292 --> 00:00:12.417
+Drive to fridge
+Follow the hall and approach the work surface.
+
+00:00:12.417 --> 00:00:14.917
+Open fridge
+Use the gripper to operate the handle.
+
+00:00:14.917 --> 00:00:16.500
+Grasp juice carton
+Close the gripper and lift the object.
+
+00:00:16.500 --> 00:00:21.542
+Drive to dining table
+Follow the hall and approach the work surface.
+
+00:00:21.542 --> 00:00:22.958
+Place juice carton on dining table
+Release the object at the delivery pose.
+
+00:00:22.958 --> 00:00:24.208
+Drive to dining sideboard
+Follow the hall and approach the work surface.
+
+00:00:24.208 --> 00:00:26.708
+Open dining sideboard
+Use the gripper to operate the handle.
+
+00:00:26.708 --> 00:00:28.292
+Grasp cloth napkin
+Close the gripper and lift the object.
+
+00:00:28.292 --> 00:00:29.542
+Drive to dining table
+Follow the hall and approach the work surface.
+
+00:00:29.542 --> 00:00:30.958
+Place cloth napkin on dining table
+Release the object at the delivery pose.
+
+00:00:30.958 --> 00:00:34.375
+Drive to kitchen cupboard
+Follow the hall and approach the work surface.
+
+00:00:34.375 --> 00:00:36.875
+Open kitchen cupboard
+Use the gripper to operate the handle.
+
+00:00:36.875 --> 00:00:38.458
+Grasp clean plate
+Close the gripper and lift the object.
+
+00:00:38.458 --> 00:00:41.875
+Drive to dining table
+Follow the hall and approach the work surface.
+
+00:00:41.875 --> 00:00:43.292
+Place clean plate on dining table
+Release the object at the delivery pose.
+
+00:00:43.292 --> 00:00:46.000
+Goal verified
+Four object placements verified.

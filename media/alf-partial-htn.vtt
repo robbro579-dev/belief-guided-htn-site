@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.708
+Decompose the task. Use the ALFWorld-style acquire, transform, and deliver phases.
+
+00:00:01.708 --> 00:00:04.167
+Drive to pantry drawer 1. Follow the planned route.
+
+00:00:04.167 --> 00:00:06.667
+Open pantry drawer 1. Inspect the open drawer for the keychain.
+
+00:00:06.667 --> 00:00:08.375
+Drawer 1 contains no keychain. The initial source assumption is refuted.
+
+00:00:08.375 --> 00:00:10.083
+Goal unmet · fixed source refuted. The fixed plan has no alternate source.
