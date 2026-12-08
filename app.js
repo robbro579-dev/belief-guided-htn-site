@@ -209,33 +209,35 @@ function downloadCsv(data) {
 
 const benchmarkList = document.querySelector("#benchmark-tables");
 const descriptions = [
-  ["Landmark-guided PANDA comparison", ["ipc-panda"]],
-  ["IPC results by domain", ["ipc-domains"]],
-  ["IPC results by application area", ["ipc-groups"]],
-  ["VirtualHome with full observability", ["virtualhome"]],
-  ["Partial observability and multi-room scheduling", ["hidden-objects", "localization", "multi-room"]],
-  ["Single execution disruptions", ["disruptions"]]
+  ["2a", "IPC results by domain (total-order)", ["ipc-domains-total"]],
+  ["2b", "IPC results by domain (partial-order)", ["ipc-domains-partial"]],
+  ["3", "IPC results by application area", ["ipc-groups"]],
+  ["4", "VirtualHome with full observability", ["virtualhome"]],
+  ["5", "Partial observability and multi-room scheduling", ["hidden-objects", "localization", "multi-room"]],
+  ["6", "Single execution disruptions", ["disruptions"]]
 ];
 const tableById = new Map(window.paperTables.map(table => [table.id, table]));
 document.querySelector("#demo-table").append(renderTable(tableById.get("demo-outcomes"), true));
-for (const [index, [title, ids]] of descriptions.entries()) {
-  const number = index + 1;
+const domains = tableById.get("ipc-domains");
+for (const order of ["Total", "Partial"]) {
+  const id = `ipc-domains-${order.toLowerCase()}`;
+  tableById.set(id, {
+    ...domains,
+    id,
+    title: `IPC results by domain (${order.toLowerCase()}-order)`,
+    rows: domains.rows.filter(row => row[1] === order),
+  });
+}
+for (const [number, title, ids] of descriptions) {
   const card = node("details", "result-card");
   card.id = ids[0];
   const heading = node("summary", "", `Table ${number} · ${title}`);
   const body = node("div", "result-body");
-  const image = node("img", "paper-table");
-  image.src = `benchmarks/table-${number}.png`;
-  image.alt = `Table ${number} from the paper. ${title}. A text version follows.`;
-  image.loading = "lazy";
-  body.append(image);
-  const accessible = node("details", "benchmark-text");
-  accessible.append(node("summary", "", "Text version and CSV"));
   for (const id of ids) {
     const table = tableById.get(id);
-    accessible.append(renderTable(table), downloadCsv(table));
+    if (ids.length > 1) body.append(node("h4", "", table.title));
+    body.append(renderTable(table), downloadCsv(table));
   }
-  body.append(accessible);
   card.append(heading, body);
   benchmarkList.append(card);
 }

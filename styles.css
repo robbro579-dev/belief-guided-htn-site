@@ -152,8 +152,6 @@ tbody th { font-weight: 650; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-.paper-table { width: min(100%, 760px); height: auto; margin-inline: auto; }
-.benchmark-text { margin-top: .7rem; }
 
 .alf-summary { margin-top: 1rem; }
 #alfworld .section-heading p { margin-top: .55rem; color: var(--muted); }
